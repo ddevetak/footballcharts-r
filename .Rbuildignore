@@ -1,0 +1,6 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$
+^r-universe-packages\.json$
+^publish_r_universe\.sh$
+^\.DS_Store$
